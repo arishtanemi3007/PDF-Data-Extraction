@@ -1,0 +1,14 @@
+# Virtual Environment Folder Isolation
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local Development Configuration Spaces
+.cursor/
+.vscode/
+.idea/
+
+# ESG Core Document and Report Ledger Exclusions (Locks Down Assets Locally)
+Data/incoming_pdfs/
+Data/output_reports/agent_*_output.json

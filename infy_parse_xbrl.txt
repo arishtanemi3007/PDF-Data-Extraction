@@ -1,0 +1,237 @@
+==================================================
+>> --- 1. NAMESPACES IDENTIFIED IN THIS FILING ---
+>> ==================================================
+>> Prefix: xbrli      -> URI: http://www.xbrl.org/2003/instance
+>> Prefix: Non-SI     -> URI: http://www.xbrl.org/2009/utr
+>> Prefix: dtr-types  -> URI: http://www.xbrl.org/dtr/type/CR/2023-12-20
+>> Prefix: in-capmkt  -> URI: https://www.sebi.gov.in/xbrl/2025-05-31/in-capmkt
+>> Prefix: in-capmkt-ent -> URI: https://www.sebi.gov.in/xbrl/BRSR/2025-05-31/in-capmkt/in-capmkt-ent
+>> Prefix: in-capmkt-roles -> URI: https://www.sebi.gov.in/xbrl/BRSR/2025-05-31/in-capmkt-roles
+>> Prefix: in-capmkt-types -> URI: https://www.sebi.gov.in/xbrl/2025-05-31/in-capmkt-types
+>> Prefix: iso4217    -> URI: http://www.xbrl.org/2003/iso4217
+>> Prefix: link       -> URI: http://www.xbrl.org/2003/linkbase
+>> Prefix: negated    -> URI: http://www.xbrl.org/2009/role/negated
+>> Prefix: net        -> URI: http://www.xbrl.org/2009/role/net
+>> Prefix: nonnum     -> URI: http://www.xbrl.org/dtr/type/non-numeric
+>> Prefix: num        -> URI: http://www.xbrl.org/dtr/type/numeric
+>> Prefix: xbrldi     -> URI: http://xbrl.org/2006/xbrldi
+>> Prefix: xbrldt     -> URI: http://xbrl.org/2005/xbrldt
+>> Prefix: xl         -> URI: http://www.xbrl.org/2003/XLink
+>> Prefix: xlink      -> URI: http://www.w3.org/1999/xlink
+>> --------------------------------------------------
+>>
+>> ==================================================
+>> --- 2. SCANNING FOR TARGET ENVIRONMENTAL TAGS ---
+>> ==================================================
+>> Tag: FacilityOrPlantLocatedInAreasOfWaterStressDomain | Value: FacilityOrPlantLocatedInAreasOfWaterStressDomain1 | FY_Ref: N/A          | Unit: N/A
+>> Tag: FacilityOrPlantLocatedInAreasOfWaterStressDomain | Value: FacilityOrPlantLocatedInAreasOfWaterStressDomain1 | FY_Ref: N/A          | Unit: N/A
+>> Tag: WhetherDescribeTheProcessesInPlaceToSafelyReclaimYourProductsForReusingRecyclingAndDisposingAtTheEndOfLifeForPlasticsIncludingPackagingEWasteHazardousWasteAndOtherWasteIsAssuredByAssurer | Value: false        | FY_Ref: DCYMain    
+  | Unit: N/A
+>> Tag: AssurerHasAssuredWhetherTheWasteCollectionPlanIsInLineWithTheExtendedProducerResponsibilityPlanSubmittedToPollutionControlBoardsAndStepsTakenToAddressTheWasteCollectionPlanIfNotSubmitted | Value: false        | FY_Ref: DCYMain    
+  | Unit: N/A
+>> Tag: WhetherDetailsOfTotalEnergyConsumptionInJoulesOrMultiplesAndEnergyIntensityIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsOfTotalEnergyConsumptionInJoulesOrMultiplesAndEnergyIntensity | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: RemarksForAssuranceOfDetailsOfTotalEnergyConsumptionInJoulesOrMultiplesAndEnergyIntensity | Value: BRSR Core Assurance | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfTheDisclosuresRelatedToWaterWithdrawalIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsOfTheDisclosuresRelatedToWaterWithdrawal | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: RemarksForAssuranceOfDetailsOfTheDisclosuresRelatedToWaterWithdrawal | Value: BRSR Core Assurance | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfTheDisclosuresRelatedToWaterDischargedIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsOfTheDisclosuresRelatedToWaterDischarged | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: RemarksForAssuranceOfDetailsOfTheDisclosuresRelatedToWaterDischarged | Value: BRSR Core Assurance | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfAirEmissionsOtherThanGhgEmissionsByTheEntityIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsOfAirEmissionsOtherThanGhgEmissionsByTheEntity | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfGreenHouseGasEmissionsAndItsIntensityIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsOfGreenHouseGasEmissionsAndItsIntensity | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: RemarksForAssuranceOfDetailsOfGreenHouseGasEmissionsAndItsIntensity | Value: BRSR Core Assurance | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssurerHasAssuredWhetherTheEntityHaveAnyProjectRelatedToReducingGreenHouseGasEmission | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForWhetherTheEntityHaveAnyProjectRelatedToReducingGreenHouseGasEmission | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsRelatedToWasteManagementByTheEntityIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsRelatedToWasteManagementByTheEntity | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: RemarksForAssuranceOfDetailsRelatedToWasteManagementByTheEntity | Value: BRSR Core Assurance | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfWasteManagementPracticesAdoptedInYourEstablishmentsAndTheStrategyAdoptedByCompanyToReduceUsageOfHazardousAndToxicChemicalsIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsOfWasteManagementPracticesAdoptedInYourEstablishmentsAndTheStrategyAdoptedByCompanyToReduceUsageOfHazardousAndToxicChemicals | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherWaterWithdrawalOrConsumptionAndDischargeInAreasOfWaterStressInKilolitresIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForWaterWithdrawalOrConsumptionAndDischargeInAreasOfWaterStressInKilolitres | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfTotalScope3EmissionsAndItsIntensityIsAssuredByAssurer | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: AssuranceSubTypeForDetailsOfTotalScope3EmissionsAndItsIntensity | Value: Reasonable   | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: DescribeTheProcessesInPlaceToSafelyReclaimYourProductsForReusingRecyclingAndDisposingAtTheEndOfLifeForEWasteExplanatoryTextBlock | Value: Not Applicable | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: DescribeTheProcessesInPlaceToSafelyReclaimYourProductsForReusingRecyclingAndDisposingAtTheEndOfLifeForHazardousWasteExplanatoryTextBlock | Value: Not Applicable | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: DescribeTheProcessesInPlaceToSafelyReclaimYourProductsForReusingRecyclingAndDisposingAtTheEndOfLifeForOtherWasteExplanatoryTextBlock | Value: Not Applicable | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfTotalEnergyConsumptionAndEnergyIntensityApplicableToTheCompany | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: TotalElectricityConsumptionFromRenewableSources | Value: 582411       | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: TotalElectricityConsumptionFromRenewableSources | Value: 485753       | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: TotalFuelConsumptionFromRenewableSources | Value: 3291         | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: TotalFuelConsumptionFromRenewableSources | Value: 0            | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: EnergyConsumptionThroughOtherSourcesFromRenewableSources | Value: 0            | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: EnergyConsumptionThroughOtherSourcesFromRenewableSources | Value: 0            | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: TotalEnergyConsumedFromRenewableSources | Value: 585702       | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: TotalEnergyConsumedFromRenewableSources | Value: 485753       | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: TotalElectricityConsumptionFromNonRenewableSources | Value: 210057       | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: TotalElectricityConsumptionFromNonRenewableSources | Value: 312952       | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: TotalFuelConsumptionFromNonRenewableSources | Value: 54675        | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: TotalFuelConsumptionFromNonRenewableSources | Value: 40743        | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: EnergyConsumptionThroughOtherSourcesFromNonRenewableSources | Value: 0            | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: EnergyConsumptionThroughOtherSourcesFromNonRenewableSources | Value: 0            | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: TotalEnergyConsumedFromNonRenewableSources | Value: 264732       | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: TotalEnergyConsumedFromNonRenewableSources | Value: 353695       | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: TotalEnergyConsumedFromRenewableAndNonRenewableSources | Value: 850434       | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: TotalEnergyConsumedFromRenewableAndNonRenewableSources | Value: 839448       | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: EnergyIntensityPerRupeeOfTurnover   | Value: 0.0000005218 | FY_Ref: DCYMain      | Unit: GigajoulePerINR
+>> Tag: EnergyIntensityPerRupeeOfTurnover   | Value: 0.0000005463 | FY_Ref: DPYMain      | Unit: GigajoulePerINR
+>> Tag: EnergyIntensityPerRupeeOfTurnoverAdjustingForPurchasingPowerParity | Value: 0.00001078   | FY_Ref: DCYMain      | Unit: GigajoulePerINR
+>> Tag: EnergyIntensityPerRupeeOfTurnoverAdjustingForPurchasingPowerParity | Value: 0.00001224   | FY_Ref: DPYMain      | Unit: GigajoulePerINR
+>> Tag: EnergyIntensityInTermOfPhysicalOutput | Value: 2.44         | FY_Ref: DCYMain      | Unit: Gigajoule
+>> Tag: EnergyIntensityInTermOfPhysicalOutput | Value: 2.46         | FY_Ref: DPYMain      | Unit: Gigajoule
+>> Tag: WhetherAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForEnergyConsumptionUnderLeadershipIndicators | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyThatUndertookIndependentAssessmentOrEvaluationOrAssuranceForEnergyConsumptionExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WaterWithdrawalBySurfaceWater       | Value: 277911       | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalBySurfaceWater       | Value: 262929       | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalByGroundwater        | Value: 52332        | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalByGroundwater        | Value: 53715        | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalByThirdPartyWater    | Value: 1755337      | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalByThirdPartyWater    | Value: 2000564      | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalBySeawaterOrDesalinatedWater | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalBySeawaterOrDesalinatedWater | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalByOthers             | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterWithdrawalByOthers             | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: TotalVolumeOfWaterWithdrawal        | Value: 2085580      | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: TotalVolumeOfWaterWithdrawal        | Value: 2317208      | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: TotalVolumeOfWaterConsumption       | Value: 1955525      | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: TotalVolumeOfWaterConsumption       | Value: 1995892      | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterIntensityPerRupeeOfTurnover    | Value: 0.0000011998 | FY_Ref: DCYMain      | Unit: KilolitersPerINR
+>> Tag: WaterIntensityPerRupeeOfTurnover    | Value: 0.0000012988 | FY_Ref: DPYMain      | Unit: KilolitersPerINR
+>> Tag: WaterIntensityPerRupeeOfTurnoverAdjustingForPurchasingPowerParity | Value: 0.00002478   | FY_Ref: DCYMain      | Unit: KilolitersPerINR
+>> Tag: WaterIntensityPerRupeeOfTurnoverAdjustingForPurchasingPowerParity | Value: 0.00002929   | FY_Ref: DPYMain      | Unit: KilolitersPerINR
+>> Tag: WaterIntensityInTermOfPhysicalOutput | Value: 5.61         | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterIntensityInTermOfPhysicalOutput | Value: 5.86         | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterIntensityTheRelevantMetricMayBeSelectedByTheEntity | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterIntensityTheRelevantMetricMayBeSelectedByTheEntity | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: AnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForWaterWithdrawal | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyInCaseAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForWaterWithdrawalExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A        
+>> Tag: WaterDischargeToSurfaceWater        | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWater        | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWaterWithOutTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWaterWithOutTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWaterWithTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWaterWithTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwater         | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwater         | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwaterWithOutTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwaterWithOutTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwaterWithTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwaterWithTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawater            | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawater            | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawaterWithOutTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawaterWithOutTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawaterWithTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawaterWithTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdParties  | Value: 130055       | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdParties  | Value: 321316       | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdPartiesWithoutTreatment | Value: 130055       | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdPartiesWithoutTreatment | Value: 321316       | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdPartiesWithTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdPartiesWithTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToOthers              | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToOthers              | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToOthersWithoutTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToOthersWithoutTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToOthersWithTreatment | Value: 0            | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: WaterDischargeToOthersWithTreatment | Value: 0            | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: TotalWaterDischargedInKilolitres    | Value: 130055       | FY_Ref: DCYMain      | Unit: Kiloliters
+>> Tag: TotalWaterDischargedInKilolitres    | Value: 321316       | FY_Ref: DPYMain      | Unit: Kiloliters
+>> Tag: WhetherAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForWaterDischarged | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyThatUndertookIndependentAssessmentOrEvaluationOrAssuranceForWaterDischargedExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfAirEmissionsOtherThanGhgEmissionsByTheEntityIsApplicableToTheCompany | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: IndicateIfAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForAirEmissionsOtherThanGHGEmissions | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyIfAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForAirEmissionsOtherThanGHGEmissionsExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherDetailsOfGreenHouseGasEmissionsAndItsIntensityIsApplicableToTheCompany | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: TotalScope1Emissions                | Value: 8745         | FY_Ref: DCYMain      | Unit: MtCO2e
+>> Tag: TotalScope1Emissions                | Value: 7150         | FY_Ref: DPYMain      | Unit: MtCO2e
+>> Tag: TotalScope2Emissions                | Value: 38586        | FY_Ref: DCYMain      | Unit: MtCO2e
+>> Tag: TotalScope2Emissions                | Value: 55881        | FY_Ref: DPYMain      | Unit: MtCO2e
+>> Tag: TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnover | Value: 0.000000029  | FY_Ref: DCYMain      | Unit: MtCO2ePerINR
+>> Tag: TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnover | Value: 0.000000041  | FY_Ref: DPYMain      | Unit: MtCO2ePerINR
+>> Tag: TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnoverAdjustedForPurchasingPowerParity | Value: 0.0000006    | FY_Ref: DCYMain      | Unit: MtCO2ePerINR
+>> Tag: TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnoverAdjustedForPurchasingPowerParity | Value: 0.0000009    | FY_Ref: DPYMain      | Unit: MtCO2ePerINR
+>> Tag: TotalScope1AndScope2EmissionsIntensityInTermOfPhysicalOutput | Value: 0.14         | FY_Ref: DCYMain      | Unit: MtCO2e
+>> Tag: TotalScope1AndScope2EmissionsIntensityInTermOfPhysicalOutput | Value: 0.19         | FY_Ref: DPYMain      | Unit: MtCO2e
+>> Tag: WhetherAnyIndicateIfAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForGreenHouseGasEmissions | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyThatUndertookIndependentAssessmentOrEvaluationOrAssuranceForGreenHouseGasEmissionsExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: DoesTheEntityHaveAnyProjectRelatedToReducingGreenHouseGasEmission | Value: Yes          | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: PlasticWaste                        | Value: 118.91       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: PlasticWaste                        | Value: 132.8        | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: EWaste                              | Value: 422.42       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: EWaste                              | Value: 470.41       | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: BioMedicalWaste                     | Value: 70.1         | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: BioMedicalWaste                     | Value: 124.84       | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: ConstructionAndDemolitionWaste      | Value: 982.84       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: ConstructionAndDemolitionWaste      | Value: 38340.11     | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: BatteryWaste                        | Value: 115.32       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: BatteryWaste                        | Value: 139.23       | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: RadioactiveWaste                    | Value: 0.12         | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: RadioactiveWaste                    | Value: 0.12         | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: OtherHazardousWaste                 | Value: 65.98        | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: OtherHazardousWaste                 | Value: 98.68        | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: OtherNonHazardousWasteGenerated     | Value: 9914.08      | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: OtherNonHazardousWasteGenerated     | Value: 10277.39     | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: TotalWasteGenerated                 | Value: 11689.77     | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: TotalWasteGenerated                 | Value: 49583.58     | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WasteIntensityPerRupeeOfTurnover    | Value: 0.0000000072 | FY_Ref: DCYMain      | Unit: TonnePerINR
+>> Tag: WasteIntensityPerRupeeOfTurnover    | Value: 0.0000000323 | FY_Ref: DPYMain      | Unit: TonnePerINR
+>> Tag: WasteIntensityPerRupeeOfTurnoverAdjustingForPurchasingPowerParity | Value: 0.0000001481 | FY_Ref: DCYMain      | Unit: TonnePerINR
+>> Tag: WasteIntensityPerRupeeOfTurnoverAdjustingForPurchasingPowerParity | Value: 0.0000007228 | FY_Ref: DPYMain      | Unit: TonnePerINR
+>> Tag: WasteIntensityInTermOfPhysicalOutput | Value: 0.03         | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: WasteIntensityInTermOfPhysicalOutput | Value: 0.03         | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WasteRecoveredThroughRecycled       | Value: 10605.7      | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: WasteRecoveredThroughRecycled       | Value: 46639.05     | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WasteRecoveredThroughReUsed         | Value: 657.12       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: WasteRecoveredThroughReUsed         | Value: 215.86       | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WasteRecoveredThroughOtherRecoveryOperations | Value: 33.06        | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: WasteRecoveredThroughOtherRecoveryOperations | Value: 63.6         | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: TotalWasteRecovered                 | Value: 11295.88     | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: TotalWasteRecovered                 | Value: 46918.51     | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WasteDisposedByIncineration         | Value: 107.22       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: WasteDisposedByIncineration         | Value: 154.94       | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WasteDisposedByLandfilling          | Value: 98.1         | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: WasteDisposedByLandfilling          | Value: 2395.88      | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WasteDisposedByOtherDisposalOperations | Value: 188.67       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: WasteDisposedByOtherDisposalOperations | Value: 114.25       | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: TotalWasteDisposed                  | Value: 393.99       | FY_Ref: DCYMain      | Unit: Tonne
+>> Tag: TotalWasteDisposed                  | Value: 2665.07      | FY_Ref: DPYMain      | Unit: Tonne
+>> Tag: WhetherAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForWasteManagement | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyThatUndertookIndependentAssessmentOrEvaluationOrAssuranceRelatedToWasteManagementExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: IndicateIfAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForAreasOfWaterStress | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyIfAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForAreasOfWaterStressExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WhetherTotalScope3EmissionsAndItsIntensityIsApplicableToTheCompany | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: TotalScope3Emissions                | Value: 179370       | FY_Ref: DCYMain      | Unit: tCO2e
+>> Tag: TotalScope3Emissions                | Value: 180737       | FY_Ref: DPYMain      | Unit: tCO2e
+>> Tag: TotalScope3EmissionsPerRupeeOfTurnover | Value: 0.00000011   | FY_Ref: DCYMain      | Unit: tCO2ePerINR
+>> Tag: TotalScope3EmissionsPerRupeeOfTurnover | Value: 0.000000117  | FY_Ref: DPYMain      | Unit: tCO2ePerINR
+>> Tag: TotalScope3EmissionIntensityTheRelevantMetricMayBeSelectedByTheEntity | Value: 0            | FY_Ref: DCYMain      | Unit: tCO2e
+>> Tag: TotalScope3EmissionIntensityTheRelevantMetricMayBeSelectedByTheEntity | Value: 0            | FY_Ref: DPYMain      | Unit: tCO2e
+>> Tag: WhetherAnyIndependentAssessmentOrEvaluationOrAssuranceHasBeenCarriedOutByAnExternalAgencyForTotalScope3Emissions | Value: true         | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: NameOfTheExternalAgencyThatUndertookIndependentAssessmentOrEvaluationOrAssuranceForTotalScope3EmissionsExplanatoryTextBlock | Value: Deloitte Haskins & Sells LLP | FY_Ref: DCYMain      | Unit: N/A
+>> Tag: WaterWithdrawalBySurfaceWaterPerArea | Value: 277911       | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterWithdrawalByGroundwaterPerArea | Value: 52332        | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterWithdrawalByThirdPartyWaterPerArea | Value: 1631025      | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterWithdrawalBySeawaterOrDesalinatedWaterPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterWithdrawalByOthersPerArea      | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: TotalVolumeOfWaterWithdrawalPerArea | Value: 1961268      | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: TotalVolumeOfWaterConsumptionPerArea | Value: 1943094      | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterIntensityPerRupeeOfTurnoverPerArea | Value: 0.0000019    | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: KilolitersPerINR
+>> Tag: WasteIntensityTheRelevantMetricMayBeSelectedByTheEntityPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWaterPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWaterWithOutTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToSurfaceWaterWithTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwaterPerArea  | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwaterWithOutTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToGroundwaterWithTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawaterPerArea     | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawaterWithOutTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToSeawaterWithTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdPartiesPerArea | Value: 18174        | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdPartiesWithoutTreatmentPerArea | Value: 18174        | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeBySentToThirdPartiesWithTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToOthersPerArea       | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
+>> Tag: WaterDischargeToOthersWithoutTreatmentPerArea | Value: 0            | FY_Ref: D_FacilityOrPlantLocatedInAreasOfWaterStress1 | Unit: Kiloliters
