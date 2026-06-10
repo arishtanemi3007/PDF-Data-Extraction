@@ -58,7 +58,7 @@ def run_specialized_sub_agent(agent_name, system_role, context_text, target_keys
         return {}
 
 def execute_agent_framework_pipeline():
-    pdf_source = "Data/incoming_pdfs/INFY_principle6.pdf" # Fallback mapping pointer
+    pdf_source = "Data/incoming_pdfs/infy_principle6.pdf" # Fallback mapping pointer
     
     # Auto-discover if batch name conventions shift
     pdf_dir = "Data/incoming_pdfs"
